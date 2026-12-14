@@ -1,0 +1,15 @@
+{
+	"schemaVersion": 1,
+	"id": "orehighlight",
+	"version": "${version}",
+	"name": "Ore Highlight",
+	"description": "Markiert wertvolle Erze und Kisten gelb.",
+	"environment": "client",
+	"entrypoints": { "client": ["de.orehighlight.OreHighlight"] },
+	"depends": {
+		"fabricloader": ">=0.18.0",
+		"minecraft": "1.21.11",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}
